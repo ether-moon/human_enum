@@ -39,6 +39,11 @@ lockfile 'rails-8.0' do
   gem 'sqlite3', '~> 2.0' # rubocop:disable Bundler/DuplicatedGem
 end
 
+lockfile 'rails-8.1' do
+  gem 'activerecord', '~> 8.1.0' # rubocop:disable Bundler/DuplicatedGem
+  gem 'sqlite3', '~> 2.0' # rubocop:disable Bundler/DuplicatedGem
+end
+
 gem 'rake', '~> 13.0'
 gem 'rspec', '~> 3.12'
 
